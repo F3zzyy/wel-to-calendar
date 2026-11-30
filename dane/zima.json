@@ -1,11 +1,11 @@
 {
   "meta": {
     "url": "https://wel.wat.edu.pl/planyzajec/zima/WEL24EL2S0.htm",
-    "fetched_at": "2026-11-27T16:16:00Z",
+    "fetched_at": "2026-11-30T18:32:56Z",
     "academic_year_start": 2026,
     "academic_year_end": 2027,
     "semester_label": "zimowy",
-    "source_updated": "27.11.2026 16:12:13"
+    "source_updated": "30.11.2026 14:39:31"
   },
   "rows": [
     [
@@ -1055,11 +1055,11 @@
         "cell_idx": 8
       },
       {
-        "text": "Apfe\nć\n0.14 42",
+        "text": "",
         "colspan": 1,
-        "rowspan": 2,
-        "bgcolor": "#A5EE6F",
-        "style": "",
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 5,
         "cell_idx": 9
       },
@@ -1277,9 +1277,18 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 6,
         "cell_idx": 10
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 6,
+        "cell_idx": 11
       },
       {
         "text": "50%\nZaMe\nć\nAW 4\nT11Ć",
@@ -1288,15 +1297,6 @@
         "bgcolor": "#CE0F31",
         "style": "",
         "row_idx": 6,
-        "cell_idx": 11
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
-        "row_idx": 6,
         "cell_idx": 12
       },
       {
@@ -1304,7 +1304,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 6,
         "cell_idx": 13
       },
@@ -1313,7 +1313,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 6,
         "cell_idx": 14
       },
@@ -1340,7 +1340,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 6,
         "cell_idx": 17
       },
@@ -1349,7 +1349,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 6,
         "cell_idx": 18
       },
@@ -1381,13 +1381,22 @@
         "cell_idx": 21
       },
       {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 6,
+        "cell_idx": 22
+      },
+      {
         "text": "Apfe",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "height:13px;width:13px;background-color:#A5EE6F",
         "row_idx": 6,
-        "cell_idx": 22
+        "cell_idx": 23
       },
       {
         "text": "Anteny i propagacja fal elektromagnetycznych",
@@ -1396,7 +1405,7 @@
         "bgcolor": "",
         "style": "",
         "row_idx": 6,
-        "cell_idx": 23
+        "cell_idx": 24
       }
     ],
     [
@@ -5453,20 +5462,20 @@
         "cell_idx": 8
       },
       {
-        "text": "",
+        "text": "Pokr\nL\n32 47",
         "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "rowspan": 2,
+        "bgcolor": "#B2DFEE",
+        "style": "",
         "row_idx": 26,
         "cell_idx": 9
       },
       {
-        "text": "",
+        "text": "Apfe\nć\n0.14 42",
         "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "rowspan": 2,
+        "bgcolor": "#A5EE6F",
+        "style": "",
         "row_idx": 26,
         "cell_idx": 10
       },
@@ -5653,11 +5662,11 @@
         "cell_idx": 6
       },
       {
-        "text": "",
+        "text": "50%\nZaMe\nć\nAW 4\nT12Ć; T",
         "colspan": 1,
         "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "bgcolor": "#CE0F31",
+        "style": "",
         "row_idx": 27,
         "cell_idx": 7
       },
@@ -5671,11 +5680,11 @@
         "cell_idx": 8
       },
       {
-        "text": "50%\nZaMe\nć\nAW 4\nT12Ć; T",
+        "text": "",
         "colspan": 1,
         "rowspan": 1,
-        "bgcolor": "#CE0F31",
-        "style": "",
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 27,
         "cell_idx": 9
       },
@@ -5693,7 +5702,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 27,
         "cell_idx": 11
       },
@@ -5725,7 +5734,7 @@
         "cell_idx": 14
       },
       {
-        "text": "",
+        "text": "L 16",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -5734,31 +5743,13 @@
         "cell_idx": 15
       },
       {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
-        "row_idx": 27,
-        "cell_idx": 16
-      },
-      {
-        "text": "L 16",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
-        "row_idx": 27,
-        "cell_idx": 17
-      },
-      {
         "text": "mgr inż. Kryk Michał",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "",
         "row_idx": 27,
-        "cell_idx": 18
+        "cell_idx": 16
       }
     ],
     [

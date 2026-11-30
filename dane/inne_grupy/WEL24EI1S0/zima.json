@@ -1,11 +1,11 @@
 {
   "meta": {
     "url": "https://wel.wat.edu.pl/planyzajec/zima/WEL24EI1S0.htm",
-    "fetched_at": "2026-11-27T16:16:01Z",
+    "fetched_at": "2026-11-30T18:32:58Z",
     "academic_year_start": 2026,
     "academic_year_end": 2027,
     "semester_label": "zimowy",
-    "source_updated": "27.11.2026 16:12:10"
+    "source_updated": "30.11.2026 14:39:28"
   },
   "rows": [
     [
@@ -2199,20 +2199,20 @@
         "cell_idx": 10
       },
       {
-        "text": "Rprr\nć\n132 61A",
-        "colspan": 3,
-        "rowspan": 1,
-        "bgcolor": "#BDE195",
-        "style": "",
-        "row_idx": 10,
-        "cell_idx": 11
-      },
-      {
         "text": "",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
+        "row_idx": 10,
+        "cell_idx": 11
+      },
+      {
+        "text": "Rprr\nć\n132 61A",
+        "colspan": 2,
+        "rowspan": 1,
+        "bgcolor": "#BDE195",
+        "style": "",
         "row_idx": 10,
         "cell_idx": 12
       },
@@ -2221,7 +2221,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 10,
         "cell_idx": 13
       },
@@ -2235,13 +2235,22 @@
         "cell_idx": 14
       },
       {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 10,
+        "cell_idx": 15
+      },
+      {
         "text": "WF\nć",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "#787878",
         "style": "",
         "row_idx": 10,
-        "cell_idx": 15
+        "cell_idx": 16
       },
       {
         "text": "Temi\nL\n16 45",
@@ -2249,15 +2258,6 @@
         "rowspan": 2,
         "bgcolor": "#D2D200",
         "style": "",
-        "row_idx": 10,
-        "cell_idx": 16
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
         "row_idx": 10,
         "cell_idx": 17
       },
@@ -2289,7 +2289,7 @@
         "cell_idx": 20
       },
       {
-        "text": "w 6",
+        "text": "",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -2298,13 +2298,22 @@
         "cell_idx": 21
       },
       {
+        "text": "w 6",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 10,
+        "cell_idx": 22
+      },
+      {
         "text": "ppłk mgr inż. Grądziel Grzegorz",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "",
         "row_idx": 10,
-        "cell_idx": 22
+        "cell_idx": 23
       }
     ],
     [
@@ -2372,20 +2381,20 @@
         "cell_idx": 6
       },
       {
-        "text": "Nara\nL\n34 61A",
-        "colspan": 3,
-        "rowspan": 1,
-        "bgcolor": "#FFEF42",
-        "style": "",
-        "row_idx": 11,
-        "cell_idx": 7
-      },
-      {
         "text": "",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
+        "row_idx": 11,
+        "cell_idx": 7
+      },
+      {
+        "text": "Nara\nL\n34 61A",
+        "colspan": 2,
+        "rowspan": 1,
+        "bgcolor": "#FFEF42",
+        "style": "",
         "row_idx": 11,
         "cell_idx": 8
       },
@@ -2394,7 +2403,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 11,
         "cell_idx": 9
       },
@@ -2408,20 +2417,20 @@
         "cell_idx": 10
       },
       {
-        "text": "50%\nZaMe\nć\nAW 4\nT12Ć",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "#CE0F31",
-        "style": "",
-        "row_idx": 11,
-        "cell_idx": 11
-      },
-      {
         "text": "",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "height:13px;width:13px",
+        "row_idx": 11,
+        "cell_idx": 11
+      },
+      {
+        "text": "50%\nZaMe\nć\nAW 4\nT12Ć",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "#CE0F31",
+        "style": "",
         "row_idx": 11,
         "cell_idx": 12
       },
@@ -2453,7 +2462,7 @@
         "cell_idx": 15
       },
       {
-        "text": "ć 6",
+        "text": "",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -2462,13 +2471,22 @@
         "cell_idx": 16
       },
       {
+        "text": "ć 6",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 11,
+        "cell_idx": 17
+      },
+      {
         "text": "mjr mgr Zawadzki Filip",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "",
         "row_idx": 11,
-        "cell_idx": 17
+        "cell_idx": 18
       }
     ],
     [
@@ -5626,11 +5644,11 @@
         "cell_idx": 5
       },
       {
-        "text": "Rprr\nć\n132 61A",
+        "text": "",
         "colspan": 1,
         "rowspan": 1,
-        "bgcolor": "#BDE195",
-        "style": "",
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
         "row_idx": 27,
         "cell_idx": 6
       },
@@ -6172,11 +6190,11 @@
         "cell_idx": 7
       },
       {
-        "text": "",
+        "text": "Rprr\nć\n132 61A",
         "colspan": 1,
         "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "bgcolor": "#BDE195",
+        "style": "",
         "row_idx": 30,
         "cell_idx": 8
       },
@@ -7745,20 +7763,20 @@
         "cell_idx": 9
       },
       {
-        "text": "",
+        "text": "Nara\nL\n34 61A",
         "colspan": 1,
         "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "bgcolor": "#FFEF42",
+        "style": "",
         "row_idx": 38,
         "cell_idx": 10
       },
       {
-        "text": "",
+        "text": "Rprr\nć\n132 61A",
         "colspan": 1,
         "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "bgcolor": "#BDE195",
+        "style": "",
         "row_idx": 38,
         "cell_idx": 11
       },
