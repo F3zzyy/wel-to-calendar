@@ -1,10 +1,11 @@
 {
   "meta": {
     "url": "https://wel.wat.edu.pl/planyzajec/zima/WEL24EL2S0.htm",
-    "fetched_at": "2026-12-03T06:24:51Z",
+    "fetched_at": "2026-12-04T14:25:16Z",
     "academic_year_start": 2026,
     "academic_year_end": 2027,
-    "semester_label": "zimowy"
+    "semester_label": "zimowy",
+    "source_updated": "04.12.2026 13:07:33"
   },
   "rows": [
     [
@@ -4616,8 +4617,8 @@
         "cell_idx": 10
       },
       {
-        "text": "WF\nw\nsala kina WAT",
-        "colspan": 2,
+        "text": "WF\nw\nspotkanie dla starostów grup - SWF sala za kratą",
+        "colspan": 1,
         "rowspan": 1,
         "bgcolor": "#787878",
         "style": "",
@@ -4625,11 +4626,11 @@
         "cell_idx": 11
       },
       {
-        "text": "",
+        "text": "WF\nw\nsala kina WAT",
         "colspan": 1,
         "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "bgcolor": "#787878",
+        "style": "",
         "row_idx": 22,
         "cell_idx": 12
       },
@@ -4638,7 +4639,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 22,
         "cell_idx": 13
       },
@@ -4647,9 +4648,18 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 22,
         "cell_idx": 14
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 22,
+        "cell_idx": 15
       },
       {
         "text": "WF\nw\nsala kina WAT",
@@ -4658,7 +4668,7 @@
         "bgcolor": "#787878",
         "style": "",
         "row_idx": 22,
-        "cell_idx": 15
+        "cell_idx": 16
       },
       {
         "text": "WF\nw\nsala kina WAT",
@@ -4666,15 +4676,6 @@
         "rowspan": 1,
         "bgcolor": "#787878",
         "style": "",
-        "row_idx": 22,
-        "cell_idx": 16
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
         "row_idx": 22,
         "cell_idx": 17
       },
@@ -4706,7 +4707,7 @@
         "cell_idx": 20
       },
       {
-        "text": "Zp. 2",
+        "text": "",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -4715,13 +4716,22 @@
         "cell_idx": 21
       },
       {
+        "text": "Zp. 2",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 22,
+        "cell_idx": 22
+      },
+      {
         "text": "mgr inż. Dudziński Bartosz",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "",
         "row_idx": 22,
-        "cell_idx": 22
+        "cell_idx": 23
       }
     ],
     [
