@@ -1,11 +1,11 @@
 {
   "meta": {
     "url": "https://wel.wat.edu.pl/planyzajec/zima/WEL24EI1S0.htm",
-    "fetched_at": "2026-12-04T14:25:17Z",
+    "fetched_at": "2026-12-08T17:45:55Z",
     "academic_year_start": 2026,
     "academic_year_end": 2027,
     "semester_label": "zimowy",
-    "source_updated": "04.12.2026 13:07:31"
+    "source_updated": "08.12.2026 08:26:23"
   },
   "rows": [
     [
@@ -2945,11 +2945,11 @@
         "cell_idx": 8
       },
       {
-        "text": "",
+        "text": "Temi\nL\n16 45",
         "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "rowspan": 2,
+        "bgcolor": "#D2D200",
+        "style": "",
         "row_idx": 14,
         "cell_idx": 9
       },
@@ -3176,7 +3176,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 15,
         "cell_idx": 11
       },
@@ -3185,7 +3185,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 15,
         "cell_idx": 12
       },
@@ -3212,7 +3212,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 15,
         "cell_idx": 15
       },
@@ -3221,7 +3221,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 15,
         "cell_idx": 16
       },
@@ -3253,22 +3253,13 @@
         "cell_idx": 19
       },
       {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
-        "row_idx": 15,
-        "cell_idx": 20
-      },
-      {
         "text": "S 4",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "height:13px;width:13px",
         "row_idx": 15,
-        "cell_idx": 21
+        "cell_idx": 20
       }
     ],
     [
@@ -6008,11 +5999,11 @@
         "cell_idx": 9
       },
       {
-        "text": "Temi\nL\n16 45",
+        "text": "",
         "colspan": 1,
-        "rowspan": 2,
-        "bgcolor": "#D2D200",
-        "style": "",
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
         "row_idx": 29,
         "cell_idx": 10
       },
@@ -6221,9 +6212,18 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 30,
         "cell_idx": 10
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "row_idx": 30,
+        "cell_idx": 11
       },
       {
         "text": "DRiW\nS\n15 47",
@@ -6231,15 +6231,6 @@
         "rowspan": 1,
         "bgcolor": "#96F4D6",
         "style": "",
-        "row_idx": 30,
-        "cell_idx": 11
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
         "row_idx": 30,
         "cell_idx": 12
       },
@@ -6289,7 +6280,7 @@
         "cell_idx": 17
       },
       {
-        "text": "Zp. 2",
+        "text": "",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -6298,13 +6289,22 @@
         "cell_idx": 18
       },
       {
+        "text": "Zp. 2",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 30,
+        "cell_idx": 19
+      },
+      {
         "text": "dr hab. inż. Kaniewski Piotr",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "",
         "row_idx": 30,
-        "cell_idx": 19
+        "cell_idx": 20
       }
     ],
     [
