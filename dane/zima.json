@@ -1,11 +1,10 @@
 {
   "meta": {
     "url": "https://wel.wat.edu.pl/planyzajec/zima/WEL24EL2S0.htm",
-    "fetched_at": "2026-12-08T17:45:53Z",
+    "fetched_at": "2026-12-09T20:04:05Z",
     "academic_year_start": 2026,
     "academic_year_end": 2027,
-    "semester_label": "zimowy",
-    "source_updated": "08.12.2026 08:26:26"
+    "semester_label": "zimowy"
   },
   "rows": [
     [
@@ -20482,7 +20481,7 @@
         "cell_idx": 23
       },
       {
-        "text": "ć 16",
+        "text": "ć 10",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -20709,7 +20708,7 @@
         "cell_idx": 23
       },
       {
-        "text": "ć 4",
+        "text": "ć 10",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",

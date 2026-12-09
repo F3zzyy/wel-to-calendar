@@ -1,11 +1,10 @@
 {
   "meta": {
     "url": "https://wel.wat.edu.pl/planyzajec/zima/WEL24EI1S0.htm",
-    "fetched_at": "2026-12-08T17:45:55Z",
+    "fetched_at": "2026-12-09T20:04:06Z",
     "academic_year_start": 2026,
     "academic_year_end": 2027,
-    "semester_label": "zimowy",
-    "source_updated": "08.12.2026 08:26:23"
+    "semester_label": "zimowy"
   },
   "rows": [
     [
@@ -18358,7 +18357,7 @@
         "cell_idx": 23
       },
       {
-        "text": "ć 9",
+        "text": "ć 6",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -18367,7 +18366,7 @@
         "cell_idx": 24
       },
       {
-        "text": "mł.chor. Koczański Maciej",
+        "text": "kpr.  Majewska Natalia",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
@@ -18591,714 +18590,6 @@
         "bgcolor": "",
         "style": "height:13px;width:13px;background-color:silver",
         "row_idx": 85,
-        "cell_idx": 23
-      },
-      {
-        "text": "ć 16",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
-        "row_idx": 85,
-        "cell_idx": 24
-      },
-      {
-        "text": "ppor. mgr Szwed Katarzyna",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "",
-        "row_idx": 85,
-        "cell_idx": 25
-      }
-    ],
-    [
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 0
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 1
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 2
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 3
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 4
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 5
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 6
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 7
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 8
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 9
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 10
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 11
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 12
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 13
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 14
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 15
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 16
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 17
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 18
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 19
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 20
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 21
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 22
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 86,
-        "cell_idx": 23
-      },
-      {
-        "text": "ć 7",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
-        "row_idx": 86,
-        "cell_idx": 24
-      },
-      {
-        "text": "st. kpr. Polankiewicz Anna",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "",
-        "row_idx": 86,
-        "cell_idx": 25
-      }
-    ],
-    [
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 0
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 1
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 2
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 3
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 4
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 5
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 6
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 7
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 8
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 9
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 10
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 11
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 12
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 13
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 14
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 15
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 16
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 17
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 18
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 19
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 20
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 21
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 22
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 87,
-        "cell_idx": 23
-      },
-      {
-        "text": "ZŻWAT",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:#A9F384",
-        "row_idx": 87,
-        "cell_idx": 24
-      },
-      {
-        "text": "Zbiórka żołnierzy WAT",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "",
-        "row_idx": 87,
-        "cell_idx": 25
-      }
-    ],
-    [
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 0
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 1
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 2
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 3
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 4
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 5
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 6
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 7
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 8
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 9
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 10
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 11
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 12
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 13
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 14
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 15
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 16
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 17
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 18
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 19
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 20
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 21
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
-        "cell_idx": 22
-      },
-      {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px;background-color:silver",
-        "row_idx": 88,
         "cell_idx": 23
       },
       {
@@ -19307,7 +18598,951 @@
         "rowspan": 1,
         "bgcolor": "",
         "style": "height:13px;width:13px",
+        "row_idx": 85,
+        "cell_idx": 24
+      },
+      {
+        "text": "mjr mgr Zawadzki Filip",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "",
+        "row_idx": 85,
+        "cell_idx": 25
+      }
+    ],
+    [
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 0
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 1
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 2
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 3
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 4
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 5
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 6
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 7
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 8
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 9
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 10
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 11
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 12
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 13
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 14
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 15
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 16
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 17
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 18
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 19
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 20
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 21
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 22
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 86,
+        "cell_idx": 23
+      },
+      {
+        "text": "ć 10",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 86,
+        "cell_idx": 24
+      },
+      {
+        "text": "ppor. mgr Szwed Katarzyna",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "",
+        "row_idx": 86,
+        "cell_idx": 25
+      }
+    ],
+    [
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 0
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 1
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 2
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 3
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 4
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 5
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 6
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 7
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 8
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 9
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 10
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 11
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 12
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 13
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 14
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 15
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 16
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 17
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 18
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 19
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 20
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 21
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 22
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 87,
+        "cell_idx": 23
+      },
+      {
+        "text": "ć 10",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 87,
+        "cell_idx": 24
+      },
+      {
+        "text": "st. kpr. Polankiewicz Anna",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "",
+        "row_idx": 87,
+        "cell_idx": 25
+      }
+    ],
+    [
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
         "row_idx": 88,
+        "cell_idx": 0
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 1
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 2
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 3
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 4
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 5
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 6
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 7
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 8
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 9
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 10
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 11
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 12
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 13
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 14
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 15
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 16
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 17
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 18
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 19
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 20
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 21
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 22
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 88,
+        "cell_idx": 23
+      },
+      {
+        "text": "ZŻWAT",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:#A9F384",
+        "row_idx": 88,
+        "cell_idx": 24
+      },
+      {
+        "text": "Zbiórka żołnierzy WAT",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "",
+        "row_idx": 88,
+        "cell_idx": 25
+      }
+    ],
+    [
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 0
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 1
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 2
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 3
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 4
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 5
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 6
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 7
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 8
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 9
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 10
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 11
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 12
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 13
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 14
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 15
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 16
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 17
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 18
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 19
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 20
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 21
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 22
+      },
+      {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px;background-color:silver",
+        "row_idx": 89,
+        "cell_idx": 23
+      },
+      {
+        "text": "ć 6",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 89,
         "cell_idx": 24
       },
       {
@@ -19316,7 +19551,7 @@
         "rowspan": 1,
         "bgcolor": "",
         "style": "",
-        "row_idx": 88,
+        "row_idx": 89,
         "cell_idx": 25
       }
     ]
