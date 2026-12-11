@@ -1,10 +1,11 @@
 {
   "meta": {
     "url": "https://wel.wat.edu.pl/planyzajec/zima/WEL24EL2S0.htm",
-    "fetched_at": "2026-12-10T22:01:53Z",
+    "fetched_at": "2026-12-11T22:57:10Z",
     "academic_year_start": 2026,
     "academic_year_end": 2027,
-    "semester_label": "zimowy"
+    "semester_label": "zimowy",
+    "source_updated": "11.12.2026 06:59:10"
   },
   "rows": [
     [
@@ -4261,11 +4262,11 @@
         "cell_idx": 9
       },
       {
-        "text": "Temi\nL\n16 45",
+        "text": "",
         "colspan": 1,
-        "rowspan": 2,
-        "bgcolor": "#D2D200",
-        "style": "",
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
         "row_idx": 20,
         "cell_idx": 10
       },
@@ -4456,7 +4457,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 21,
         "cell_idx": 9
       },
@@ -4465,7 +4466,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 21,
         "cell_idx": 10
       },
@@ -4506,13 +4507,22 @@
         "cell_idx": 14
       },
       {
+        "text": "",
+        "colspan": 1,
+        "rowspan": 1,
+        "bgcolor": "",
+        "style": "height:13px;width:13px",
+        "row_idx": 21,
+        "cell_idx": 15
+      },
+      {
         "text": "Kstr",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "height:13px;width:13px;background-color:#C5C0DC",
         "row_idx": 21,
-        "cell_idx": 15
+        "cell_idx": 16
       },
       {
         "text": "Kodowanie sygnałów transmisyjnych",
@@ -4521,7 +4531,7 @@
         "bgcolor": "",
         "style": "",
         "row_idx": 21,
-        "cell_idx": 16
+        "cell_idx": 17
       }
     ],
     [
@@ -6025,11 +6035,11 @@
         "cell_idx": 8
       },
       {
-        "text": "",
+        "text": "Temi\nL\n16 45",
         "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "rowspan": 2,
+        "bgcolor": "#D2D200",
+        "style": "",
         "row_idx": 29,
         "cell_idx": 9
       },
@@ -6256,7 +6266,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 30,
         "cell_idx": 12
       },
@@ -6265,7 +6275,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 30,
         "cell_idx": 13
       },
@@ -6283,7 +6293,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "height:13px;width:13px",
+        "style": "border-right:solid 2.0pt;height:13px;width:13px",
         "row_idx": 30,
         "cell_idx": 15
       },
@@ -6292,7 +6302,7 @@
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
-        "style": "border-right:solid 2.0pt;height:13px;width:13px",
+        "style": "height:13px;width:13px",
         "row_idx": 30,
         "cell_idx": 16
       },
@@ -6324,22 +6334,13 @@
         "cell_idx": 19
       },
       {
-        "text": "",
-        "colspan": 1,
-        "rowspan": 1,
-        "bgcolor": "",
-        "style": "height:13px;width:13px",
-        "row_idx": 30,
-        "cell_idx": 20
-      },
-      {
         "text": "Oś",
         "colspan": 1,
         "rowspan": 1,
         "bgcolor": "",
         "style": "height:13px;width:13px;background-color:#4D9548",
         "row_idx": 30,
-        "cell_idx": 21
+        "cell_idx": 20
       },
       {
         "text": "Ochrona środowiska",
@@ -6348,7 +6349,7 @@
         "bgcolor": "",
         "style": "",
         "row_idx": 30,
-        "cell_idx": 22
+        "cell_idx": 21
       }
     ],
     [
